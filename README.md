@@ -8,3 +8,8 @@
 **G. Install HP**: buka URL Pages di Chrome Android > menu > *Install app*.
 **H. Backup**: di Apps Script, Triggers > tambah `backupHarian` (time-driven, harian). Restore: buka salinan backup di Drive dan pakai sebagai spreadsheet utama (pasang ulang Code.gs, deploy ulang, ganti API_URL).
 Akun guru/santri dibuat admin di menu Pengguna. Santri baru melihat nilai setelah admin menekan *Publikasikan*.
+
+## PENTING saat upload ke GitHub
+Unggah **seluruh isi** ZIP termasuk folder `css/`, `js/`, dan `assets/icons/` (GitHub web tidak mengunggah folder kosong; seret folder langsung ke halaman Upload). Tanpa folder tersebut aplikasi tampil polos dan tidak berfungsi.
+Setelah memperbarui `Code.gs`: jalankan ulang `setupDatabase` sekali, lalu Deploy > Manage deployments > Edit > New version.
+Akun santri: role SANTRI, username = NIS (harus sudah ada di Data Santri). Import santri: CSV (pemisah koma atau titik koma) dengan kolom NIS, NAMA, JK, KELAS, KET; unduh template dari menu Santri.
