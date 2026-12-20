@@ -1,6 +1,6 @@
 const API_URL='https://script.google.com/macros/s/AKfycbx-Mrhs0tYeiJJI71eALKM8a8MkQNu7XE4NJ6rV3Hn8BpFxGf6GOUn4mzNIIThPP_rF6g/exec'; // tempel URL Apps Script berakhiran /exec di sini
 const APP_VER='8.0';
-const KELAS=['Pegon Bacaan','Lambatan','Cepatan','Pra-Saringan','Saringan']; // urut naik kelas, sama dengan Code.gs
+const KELAS=['Bacaan','Pegon','Lambatan','Cepatan','Pra-Saringan','Saringan']; // urut naik kelas, sama dengan Code.gs
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let S=null;try{S=JSON.parse(sessionStorage.getItem('pbm')||'null');}catch(e){}
 let charts=[],tt,dirty=null,cur='',SORT={},idleT,ip=null,NAVSID=null;
